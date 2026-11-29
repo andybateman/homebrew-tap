@@ -1,6 +1,6 @@
 cask "solidcraft" do
-  version "0.51.2"
-  sha256 "f601c5c7354ec547addddd1e56c5b89e38f5d53e1fe10922c899d6d811a13080"
+  version "0.52.0"
+  sha256 "8805de7401e0cf0c03eec5a5ab04f3b05612b723780d2c7d0a316831a08ac7ad"
 
   url "https://github.com/tangency-labs/solidcraft/releases/download/v#{version}/solidcraft-#{version}-macos-universal.dmg"
   name "SolidCraft"
