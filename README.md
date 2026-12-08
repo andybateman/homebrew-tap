@@ -1,10 +1,10 @@
 # andybateman/tap
 
 <!-- Project metadata: read by the project tools, hidden when the README is rendered.
-**Keywords:** Homebrew, tap, cask, formula, termlogo, SolidCraft, iOpenPod, GitHub releases, GitHub Actions, auto-bump, livecheck, quarantine, Gatekeeper, macOS, MacBook setup, Brewfile
+**Keywords:** Homebrew, tap, cask, formula, termlogo, SolidCraft, iOpenPod, CueRecord, GitHub releases, GitHub Actions, auto-bump, livecheck, quarantine, Gatekeeper, macOS, MacBook setup, Brewfile
 **Status:** Active
 **Start Date:** 2026-10-21
-**Last Updated:** 2026-11-02
+**Last Updated:** 2026-12-08
 -->
 
 Personal Homebrew tap: Mac apps that publish GitHub releases but have no official cask, plus Andy's own `termlogo` formula.
@@ -20,8 +20,9 @@ brew install --cask andybateman/tap/solidcraft
 |---|---|---|---|
 | `solidcraft` | SolidCraft.app, plus `solidcraft-cli` on PATH | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Universal build |
 | `iopenpod` | iOpenPod.app | [TheRealSavi/iOpenPod](https://github.com/TheRealSavi/iOpenPod) | arm64 and x86_64 builds |
+| `cuerecord` | CueRecord.app (screen recorder with teleprompter) | [nolangz/CueRecord](https://github.com/nolangz/CueRecord) | Universal build; Developer ID signed and notarised, so no quarantine step |
 
-Both upstream builds are ad-hoc signed and not notarised, so each cask clears the
+The SolidCraft and iOpenPod builds are ad-hoc signed and not notarised, so those casks clear the
 `com.apple.quarantine` flag in `postflight`. Only add apps you trust on that basis.
 
 ## Formulae
@@ -65,7 +66,7 @@ python3 .github/scripts/bump.py --dry-run
 
 ## Adding a cask
 
-1. Write `Casks/<token>.rb`, following the existing two.
+1. Write `Casks/<token>.rb`, following the existing ones.
 2. Add the token, repo and asset name pattern to `CASKS` in `bump.py`.
 3. `brew style Casks/<token>.rb && brew audit --cask andybateman/tap/<token>`.
 4. Add `cask "andybateman/tap/<token>"` to the MacBook project's Brewfile.

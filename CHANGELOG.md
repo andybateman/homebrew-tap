@@ -1,5 +1,11 @@
 # Changelog - andybateman/tap
 
+## [2026-12-08] - CueRecord cask
+
+- Added `Casks/cuerecord.rb` for CueRecord 2.0.4 (nolangz/CueRecord, Apache 2.0), a screen recorder with a built-in teleprompter. The build is Developer ID signed and notarised, so the cask has no quarantine step. Requires macOS 14; `zap` clears its sandbox container.
+- Added it to `CASKS` in `bump.py` (asset `CueRecord-v{v}.dmg`); `--dry-run` passes with nothing to bump.
+- `brew style` and `brew audit --cask --online` pass. Newer Homebrew refuses casks from untrusted taps, so the cask was trusted on the MacBook with `brew trust --cask andybateman/tap/cuerecord`.
+
 ## [2026-11-11] - Documentation
 
 - Pulled `main` forward from `a3fd224` to `a258214` (fast-forward; the working tree was clean). This brought in the `termlogo` formula (moved from the termlogo repo's own tap), its style fix, and the SolidCraft and iOpenPod bumps to 0.30.1 and 2.1.3.

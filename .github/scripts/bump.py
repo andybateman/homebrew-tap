@@ -31,6 +31,10 @@ CASKS = {
             "intel": "iOpenPod-{v}-macOS-x86_64.dmg",
         },
     },
+    "cuerecord": {
+        "repo": "nolangz/CueRecord",
+        "assets": {None: "CueRecord-v{v}.dmg"},
+    },
 }
 
 
