@@ -1,5 +1,9 @@
 # Changelog - andybateman/tap
 
+## [2026-12-09] - CueRecord cask removed
+
+- Removed `Casks/cuerecord.rb` and its `bump.py` entry. CueRecord was replaced on the MacBook by Lectern, a local build, so the cask is no longer used.
+
 ## [2026-12-08] - CueRecord cask
 
 - Added `Casks/cuerecord.rb` for CueRecord 2.0.4 (nolangz/CueRecord, Apache 2.0), a screen recorder with a built-in teleprompter. The build is Developer ID signed and notarised, so the cask has no quarantine step. Requires macOS 14; `zap` clears its sandbox container.
