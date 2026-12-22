@@ -4,7 +4,7 @@
 **Keywords:** Homebrew, tap, cask, formula, termlogo, SolidCraft, iOpenPod, GitHub releases, GitHub Actions, auto-bump, livecheck, quarantine, Gatekeeper, macOS, MacBook setup, Brewfile
 **Status:** Active
 **Start Date:** 2026-10-21
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-22
 -->
 
 Personal Homebrew tap: Mac apps that publish GitHub releases but have no official cask, plus Andy's own `termlogo` formula.
@@ -21,8 +21,9 @@ brew install --cask andybateman/tap/solidcraft
 | `solidcraft` | SolidCraft.app, plus `solidcraft-cli` on PATH | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Universal build |
 | `iopenpod` | iOpenPod.app | [TheRealSavi/iOpenPod](https://github.com/TheRealSavi/iOpenPod) | arm64 and x86_64 builds |
 
-The SolidCraft and iOpenPod builds are ad-hoc signed and not notarised, so those casks clear the
-`com.apple.quarantine` flag in `postflight`. Only add apps you trust on that basis.
+The iOpenPod builds are ad-hoc signed and not notarised, so that cask clears the
+`com.apple.quarantine` flag in `postflight`. Only add apps you trust on that basis. SolidCraft is
+Developer ID signed and notarised, so its cask has no quarantine step.
 
 ## Formulae
 

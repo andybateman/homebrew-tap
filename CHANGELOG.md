@@ -1,5 +1,10 @@
 # Changelog - andybateman/tap
 
+## [2026-12-22] - SolidCraft quarantine step removed
+
+- Removed the `postflight_steps` quarantine step from `Casks/solidcraft.rb`. On macOS 27.3 `xattr` failed with "Operation not permitted" on the installed app, so the 0.68.0 upgrade rolled back to 0.67.1.
+- The step is no longer needed: 0.67.1 and 0.68.0 are both Developer ID signed and notarised (checked with `spctl` and `stapler`). README and caveats updated to match.
+
 ## [2026-12-09] - CueRecord cask removed
 
 - Removed `Casks/cuerecord.rb` and its `bump.py` entry. CueRecord was replaced on the MacBook by Lectern, a local build, so the cask is no longer used.
