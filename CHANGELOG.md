@@ -1,5 +1,9 @@
 # Changelog - andybateman/tap
 
+## [2026-12-28] - Whack-a-Hamster cask
+
+- Added `Casks/whack-a-hamster.rb` for our own game, 1.0.0, and its entry in `bump.py`. It's Developer ID signed and notarised, so there's no quarantine step. `zap` clears the best score and the chosen look.
+
 ## [2026-12-22] - SolidCraft quarantine step removed
 
 - Removed the `postflight_steps` quarantine step from `Casks/solidcraft.rb`. On macOS 27.3 `xattr` failed with "Operation not permitted" on the installed app, so the 0.68.0 upgrade rolled back to 0.67.1.

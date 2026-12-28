@@ -31,6 +31,10 @@ CASKS = {
             "intel": "iOpenPod-{v}-macOS-x86_64.dmg",
         },
     },
+    "whack-a-hamster": {
+        "repo": "andybateman/whack-a-hamster",
+        "assets": {None: "Whack-a-Hamster-{v}.zip"},
+    },
 }
 
 

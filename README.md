@@ -1,10 +1,10 @@
 # andybateman/tap
 
 <!-- Project metadata: read by the project tools, hidden when the README is rendered.
-**Keywords:** Homebrew, tap, cask, formula, termlogo, SolidCraft, iOpenPod, GitHub releases, GitHub Actions, auto-bump, livecheck, quarantine, Gatekeeper, macOS, MacBook setup, Brewfile
+**Keywords:** Homebrew, tap, cask, formula, termlogo, SolidCraft, iOpenPod, Whack-a-Hamster, GitHub releases, GitHub Actions, auto-bump, livecheck, quarantine, Gatekeeper, macOS, MacBook setup, Brewfile
 **Status:** Active
 **Start Date:** 2026-10-21
-**Last Updated:** 2026-12-22
+**Last Updated:** 2026-12-28
 -->
 
 Personal Homebrew tap: Mac apps that publish GitHub releases but have no official cask, plus Andy's own `termlogo` formula.
@@ -20,6 +20,7 @@ brew install --cask andybateman/tap/solidcraft
 |---|---|---|---|
 | `solidcraft` | SolidCraft.app, plus `solidcraft-cli` on PATH | [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | Universal build |
 | `iopenpod` | iOpenPod.app | [TheRealSavi/iOpenPod](https://github.com/TheRealSavi/iOpenPod) | arm64 and x86_64 builds |
+| `whack-a-hamster` | Whack-a-Hamster.app, a game for the Logitech MX Creative Keypad | [andybateman/whack-a-hamster](https://github.com/andybateman/whack-a-hamster) | Universal build, our own, signed and notarised |
 
 The iOpenPod builds are ad-hoc signed and not notarised, so that cask clears the
 `com.apple.quarantine` flag in `postflight`. Only add apps you trust on that basis. SolidCraft is
