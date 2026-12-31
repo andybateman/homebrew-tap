@@ -1,6 +1,6 @@
 cask "whack-a-hamster" do
-  version "1.0.0"
-  sha256 "430397fffa8605fcd0d213c4069890a5b7247c5e260b63e710babb5ff74df038"
+  version "1.1.0"
+  sha256 "1dbefd3eab3ca9b4cee5b71e05e5e60f16f2174797a9ce8d15d0fefc799625bf"
 
   url "https://github.com/andybateman/whack-a-hamster/releases/download/v#{version}/Whack-a-Hamster-#{version}.zip"
   name "Whack-a-Hamster"
